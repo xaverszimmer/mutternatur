@@ -26,3 +26,9 @@
   X-Robots-Tag: noindex, nofollow, noarchive
 /gaemsenfilm/*
   X-Robots-Tag: noindex, nofollow, noarchive
+
+# Werksfotograf landing page: unlisted (only reached via direct link), keep out of search engines
+/werksfotograf
+  X-Robots-Tag: noindex, nofollow, noarchive
+/werksfotograf/*
+  X-Robots-Tag: noindex, nofollow, noarchive
