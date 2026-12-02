@@ -32,3 +32,9 @@
   X-Robots-Tag: noindex, nofollow, noarchive
 /werksfotograf/*
   X-Robots-Tag: noindex, nofollow, noarchive
+
+# Rehefilm pitch page: unlisted (only reached via direct link), keep out of search engines
+/rehefilm
+  X-Robots-Tag: noindex, nofollow, noarchive
+/rehefilm/*
+  X-Robots-Tag: noindex, nofollow, noarchive
